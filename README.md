@@ -6,7 +6,7 @@ Soluzioni brutte e inefficienti, scritte alle 6:00 di mattina, per risolvere i p
 
 ![2015](https://img.shields.io/badge/2015-32_stars-88540b) &nbsp;
 ![2016](https://img.shields.io/badge/2016-20_stars-88540b) &nbsp;
-![2017](https://img.shields.io/badge/2017-30_stars-88540b) &nbsp;
+![2017](https://img.shields.io/badge/2017-32_stars-88540b) &nbsp;
 ![2018](https://img.shields.io/badge/2018-14_stars-black) &nbsp;
 ![2019](https://img.shields.io/badge/2019-14_stars-black)
 
@@ -20,4 +20,4 @@ Soluzioni brutte e inefficienti, scritte alle 6:00 di mattina, per risolvere i p
 
 <br>
 
-![Total](https://img.shields.io/badge/Total-326_stars-gold)
+![Total](https://img.shields.io/badge/Total-328_stars-gold)
