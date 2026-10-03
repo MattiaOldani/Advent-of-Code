@@ -1,2 +1,8 @@
-# Python venv
+# VSCode
+.vscode/
+
+# Python
 venv/
+
+# Altro
+todo.md
