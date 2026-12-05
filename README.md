@@ -17,8 +17,8 @@ Soluzioni brutte e inefficienti, scritte alle 6:00 di mattina, per risolvere i p
 ![2024](https://img.shields.io/badge/2024-40_stars-silver)
 
 ![2025](https://img.shields.io/badge/2025-24_stars-gold) &nbsp;
-![2026](https://img.shields.io/badge/2026-08_stars-black) &nbsp;
+![2026](https://img.shields.io/badge/2026-10_stars-88540b) &nbsp;
 
 <br>
 
-![Total](https://img.shields.io/badge/Total-328_stars-gold)
+![Total](https://img.shields.io/badge/Total-330_stars-gold)
